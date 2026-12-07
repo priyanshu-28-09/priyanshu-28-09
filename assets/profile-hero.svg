@@ -63,14 +63,14 @@
   </g>
 
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="78" fill="#C77B9B" font-size="13" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING / 01</text>
+    <text x="76" y="78" fill="#C77B9B" font-size="14" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING / 01</text>
     <path d="M76 104H144" stroke="url(#accentGradient)" stroke-width="2"/>
 
     <text x="72" y="191" fill="url(#nameGradient)" font-size="62" font-weight="700" letter-spacing="1.5">PRIYANSHU</text>
     <text x="72" y="258" fill="url(#nameGradient)" font-size="62" font-weight="700" letter-spacing="1.5">VISHWAKARMA</text>
 
-    <text x="76" y="311" fill="#F8F0F3" font-size="21" font-weight="400" letter-spacing="0.4">Aspiring Software Engineer</text>
-    <text x="76" y="353" fill="#D9B6C5" font-size="18" font-weight="500" letter-spacing="1.6">JAVA  <tspan fill="#7D1A3D">/</tspan>  DSA  <tspan fill="#7D1A3D">/</tspan>  FULL-STACK DEVELOPMENT</text>
+    <text x="76" y="311" fill="#F8F0F3" font-size="27" font-weight="400" letter-spacing="0.4">Aspiring Software Engineer</text>
+    <text x="76" y="353" fill="#D9B6C5" font-size="24" font-weight="500" letter-spacing="1.6">JAVA  <tspan fill="#7D1A3D">/</tspan>  DSA  <tspan fill="#7D1A3D">/</tspan>  FULL-STACK DEVELOPMENT</text>
 
     <g transform="translate(690 143)" opacity="0.92">
       <circle cx="85" cy="67" r="73" fill="none" stroke="#7D1A3D" stroke-opacity="0.54" stroke-width="1"/>

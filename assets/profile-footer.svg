@@ -19,7 +19,7 @@
   <path d="M48 30H396" stroke="url(#footerLine)" stroke-width="2" stroke-dasharray="84 264">
     <animate attributeName="stroke-dashoffset" values="348;0;348" dur="9s" repeatCount="indefinite"/>
   </path>
-  <text x="48" y="80" fill="#F5C5D7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="1.5">THANK YOU FOR VISITING</text>
-  <text x="852" y="80" fill="#A98795" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" letter-spacing="2">PRIYANSHU VISHWAKARMA</text>
-  <text x="48" y="112" fill="#8C707D" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.5">JAVA  /  DSA  /  SOFTWARE DEVELOPMENT</text>
+  <text x="48" y="80" fill="#F5C5D7" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" letter-spacing="1.5">THANK YOU FOR VISITING</text>
+  <text x="852" y="80" fill="#A98795" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="end" letter-spacing="2">PRIYANSHU VISHWAKARMA</text>
+  <text x="48" y="112" fill="#8C707D" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="1.5">JAVA  /  DSA  /  SOFTWARE DEVELOPMENT</text>
 </svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" role="img" aria-labelledby="title description">
+  <title id="title">Thank you for visiting</title>
+  <desc id="description">A minimal dark burgundy footer with a softly animated rose accent line.</desc>
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0C0C"/>
+      <stop offset="1" stop-color="#190312"/>
+    </linearGradient>
+    <linearGradient id="footerLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#591126"/>
+      <stop offset="0.5" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#7D1A3D"/>
+      <animate attributeName="x1" values="0%;100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;0%;100%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="140" rx="14" fill="url(#footerBg)"/>
+  <path d="M48 30H852" stroke="#C77B9B" stroke-opacity="0.16"/>
+  <path d="M48 30H396" stroke="url(#footerLine)" stroke-width="2" stroke-dasharray="84 264">
+    <animate attributeName="stroke-dashoffset" values="348;0;348" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <text x="48" y="80" fill="#F5C5D7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="1.5">THANK YOU FOR VISITING</text>
+  <text x="852" y="80" fill="#A98795" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" letter-spacing="2">PRIYANSHU VISHWAKARMA</text>
+  <text x="48" y="112" fill="#8C707D" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.5">JAVA  /  DSA  /  SOFTWARE DEVELOPMENT</text>
+</svg>
